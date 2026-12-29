@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1>Gabriel Rocha</h1>
+<h1>Gabriel Gonçalves da Rocha</h1>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=1200&color=39FF14&center=true&vCenter=true&width=620&lines=Software+Engineer+%C2%B7+Data+%26+AI;Data+%26+AI+Engineer+%40+WHB+Automotive;RAG+%C2%B7+Pipelines+%C2%B7+Modelagem+de+dados;Do+ERP+ao+LLM%2C+dados+no+centro+de+tudo" alt="Typing SVG" />
